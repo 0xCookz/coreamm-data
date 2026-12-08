@@ -1,0 +1,18 @@
+{
+ "t": 1796773058590,
+ "block": 20432982,
+ "mid": 59.9685,
+ "quoting": true,
+ "bid": 59.8856,
+ "ask": 60.0355,
+ "deskMid": 59.9605,
+ "spreadBps": 25,
+ "inventoryUsdc": 0.874065,
+ "inventoryHype": 1.4307874204517048,
+ "navHype": 1.445364767204984,
+ "shares": 1.5,
+ "navPerShare": 0.9635765114699893,
+ "spreadCapturedHype": 0.018715878793841623,
+ "volumeHype": 42.37294387359775,
+ "desk": "0x450B454bD1043533B2277cE8335646C557C60888"
+}
