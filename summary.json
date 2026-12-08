@@ -1,86 +1,86 @@
 {
  "since": 1796763792164,
- "minutes": 2,
+ "minutes": 4,
  "pools": {
   "uni-v4-hype-usdc": {
    "name": "Uniswap v4 · HYPE/USDC",
-   "n": 2,
-   "sumAbs": 42.09,
-   "outside": 2,
-   "worst": -25.03,
+   "n": 4,
+   "sumAbs": 101.33000000000001,
+   "outside": 4,
+   "worst": -32.56,
    "last": {
-    "px": 59.4643,
-    "bps": -25.03
+    "px": 59.4455,
+    "bps": -26.68
    },
-   "meanAbs": 21.05
+   "meanAbs": 25.33
   },
   "uni-v4-hype-usdc-30": {
    "name": "Uniswap v4 · HYPE/USDC 0.3%",
-   "n": 2,
-   "sumAbs": 19.18,
-   "outside": 0,
-   "worst": 9.81,
+   "n": 4,
+   "sumAbs": 42.43,
+   "outside": 1,
+   "worst": -16.11,
    "last": {
-    "px": 59.5577,
-    "bps": -9.37
+    "px": 59.562,
+    "bps": -7.14
    },
-   "meanAbs": 9.59
+   "meanAbs": 10.61
   },
   "uni-v4-whype-usdc": {
    "name": "Uniswap v4 · WHYPE/USDC",
-   "n": 2,
-   "sumAbs": 37.89,
-   "outside": 1,
-   "worst": -29.25,
+   "n": 4,
+   "sumAbs": 102.41,
+   "outside": 3,
+   "worst": -36.77,
    "last": {
     "px": 59.4391,
-    "bps": -29.25
+    "bps": -27.75
    },
-   "meanAbs": 18.95
+   "meanAbs": 25.6
   },
   "aero-slipstream": {
    "name": "Aero Slipstream · USDC/WHYPE",
-   "n": 2,
-   "sumAbs": 40.91,
-   "outside": 1,
-   "worst": -29.89,
+   "n": 4,
+   "sumAbs": 97.88,
+   "outside": 3,
+   "worst": -33,
    "last": {
-    "px": 59.4353,
-    "bps": -29.89
+    "px": 59.4616,
+    "bps": -23.97
    },
-   "meanAbs": 20.45
+   "meanAbs": 24.47
   },
   "ramses-v3": {
    "name": "Ramses v3 · USDC/WHYPE 0.13%",
-   "n": 1,
-   "sumAbs": 29.89,
-   "outside": 1,
-   "worst": -29.89,
+   "n": 3,
+   "sumAbs": 89.66,
+   "outside": 3,
+   "worst": -34.72,
    "last": {
-    "px": 59.4353,
-    "bps": -29.89
+    "px": 59.4552,
+    "bps": -25.05
    },
    "meanAbs": 29.89
   }
  },
  "band": 12.5,
- "leakedUsd": 9.25,
- "updated": 1796763862300,
- "block": 20345694,
- "mid": 59.6135,
+ "leakedUsd": 27.04,
+ "updated": 1796763944235,
+ "block": 20346472,
+ "mid": 59.6045,
  "volumes": {
-  "0x97796d80b6a1db78632f7451196b04f307329eb6": 4801311.97112189,
-  "0xd329b88ba62483918c3f6c9421178345cf9eebc2": 2354280.38178977,
-  "0x1375302e69c9a360ff6c54f7c44e962dd0b8e59b441cf6bdfb915ce2888bf79a": 762042.155971334,
-  "0x9e958e4844353f3c17ffca701214dad5c6f96dec": 742674.519092384,
-  "0xf9b8a9101438145d62c9f03156b203c6c573931167e2d36f9061a32575706c8a": 482935.742552317,
-  "0x818d226378fa4b5d26d874dd3de1a605aa9baad6c7a9d8ea6781dda4138f6ddf": 369544.521412025,
-  "0xde07161f99a7c01c56f602e73f31918cbdac9bbc": 363166.720774984,
+  "0x97796d80b6a1db78632f7451196b04f307329eb6": 4803656.83337912,
+  "0xd329b88ba62483918c3f6c9421178345cf9eebc2": 2354576.34380581,
+  "0x1375302e69c9a360ff6c54f7c44e962dd0b8e59b441cf6bdfb915ce2888bf79a": 762047.009225597,
+  "0x9e958e4844353f3c17ffca701214dad5c6f96dec": 744894.14409623,
+  "0xf9b8a9101438145d62c9f03156b203c6c573931167e2d36f9061a32575706c8a": 482935.75029561,
+  "0x818d226378fa4b5d26d874dd3de1a605aa9baad6c7a9d8ea6781dda4138f6ddf": 369556.188375425,
+  "0xde07161f99a7c01c56f602e73f31918cbdac9bbc": 363182.454568995,
   "0x7bc032d75b742560db1a08dad3599623e39beae42856b592e132c0b498a62752": 359801.674138912,
-  "0xea5ce625c5dc4d657755d526ca8ef16936ca1ba13d60cfe653c38048631f35f7": 341369.404163567,
-  "0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d": 330848.824079219,
-  "0xb3032695ffb0a66e6342876dd2386835471466cb2bb70f341947d98a69e265cc": 273376.931648312,
-  "0xee608adaff92fff7334dcdabbcfbd0218f617b6a84046f7f48ca6ce2fce385d5": 263062.324449268,
+  "0xea5ce625c5dc4d657755d526ca8ef16936ca1ba13d60cfe653c38048631f35f7": 342348.143091564,
+  "0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d": 331426.924972553,
+  "0xb3032695ffb0a66e6342876dd2386835471466cb2bb70f341947d98a69e265cc": 273492.249474788,
+  "0xee608adaff92fff7334dcdabbcfbd0218f617b6a84046f7f48ca6ce2fce385d5": 263258.975770891,
   "0xfc13870ea237809c83ed6e7d3f075c9be732fc15c39f9c112e8cc14257f6cc2c": 249597.014715127,
   "0x5b6860b63e13111f94f1e4caee6b93e3027c450425b8fe847acec3a7cb33bdc3": 244383.290094585,
   "0x0bca58fdaab2b74491fd4b634a7a56a67a1d67f402a149d49a8438bce423d72e": 238703.068208938,
@@ -88,6 +88,6 @@
   "0x486bc3508e5ba77698f13dedb3e4850f24c6cd7b2bd44f087619e5fb80044081": 205112.713605327,
   "0x67afe24200f22fcfcf72542d96f254f5baabe47093db3423e5629db3e332d178": 194899.272323921,
   "0xc405f5a1878e005804ee20b3b0007860aefb552f58cb54b056ecbb8c39ca6d89": 182010.066795497,
-  "0xf3ac4f8eedc7d6f26e56d6d41955216fe2a2530891a565e53db50e4b6d186573": 165731.698581845
+  "0xf3ac4f8eedc7d6f26e56d6d41955216fe2a2530891a565e53db50e4b6d186573": 166032.27090759
  }
 }
