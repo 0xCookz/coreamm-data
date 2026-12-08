@@ -1,73 +1,73 @@
 {
  "since": 1796763792164,
- "minutes": 4,
+ "minutes": 7,
  "pools": {
   "uni-v4-hype-usdc": {
    "name": "Uniswap v4 · HYPE/USDC",
-   "n": 4,
-   "sumAbs": 101.33000000000001,
-   "outside": 4,
+   "n": 7,
+   "sumAbs": 161.68,
+   "outside": 7,
    "worst": -32.56,
    "last": {
-    "px": 59.4455,
-    "bps": -26.68
+    "px": 59.4477,
+    "bps": -21.37
    },
-   "meanAbs": 25.33
+   "meanAbs": 23.1
   },
   "uni-v4-hype-usdc-30": {
    "name": "Uniswap v4 · HYPE/USDC 0.3%",
-   "n": 4,
-   "sumAbs": 42.43,
+   "n": 7,
+   "sumAbs": 49.60000000000001,
    "outside": 1,
    "worst": -16.11,
    "last": {
-    "px": 59.562,
-    "bps": -7.14
+    "px": 59.5549,
+    "bps": -3.38
    },
-   "meanAbs": 10.61
+   "meanAbs": 7.09
   },
   "uni-v4-whype-usdc": {
    "name": "Uniswap v4 · WHYPE/USDC",
-   "n": 4,
-   "sumAbs": 102.41,
-   "outside": 3,
+   "n": 7,
+   "sumAbs": 168.54,
+   "outside": 6,
    "worst": -36.77,
    "last": {
-    "px": 59.4391,
-    "bps": -27.75
+    "px": 59.4419,
+    "bps": -22.35
    },
-   "meanAbs": 25.6
+   "meanAbs": 24.08
   },
   "aero-slipstream": {
    "name": "Aero Slipstream · USDC/WHYPE",
-   "n": 4,
-   "sumAbs": 97.88,
-   "outside": 3,
+   "n": 7,
+   "sumAbs": 160.12,
+   "outside": 6,
    "worst": -33,
    "last": {
-    "px": 59.4616,
-    "bps": -23.97
+    "px": 59.4484,
+    "bps": -21.25
    },
-   "meanAbs": 24.47
+   "meanAbs": 22.87
   },
   "ramses-v3": {
    "name": "Ramses v3 · USDC/WHYPE 0.13%",
-   "n": 3,
-   "sumAbs": 89.66,
-   "outside": 3,
+   "n": 6,
+   "sumAbs": 151.9,
+   "outside": 6,
    "worst": -34.72,
    "last": {
-    "px": 59.4552,
-    "bps": -25.05
+    "px": 59.4466,
+    "bps": -21.56
    },
-   "meanAbs": 29.89
+   "meanAbs": 25.32
   }
  },
  "band": 12.5,
- "leakedUsd": 27.04,
- "updated": 1796763944235,
- "block": 20346472,
- "mid": 59.6045,
+ "leakedUsd": 40.32,
+ "updated": 1796764131234,
+ "block": 20348232,
+ "mid": 59.575,
  "volumes": {
   "0x97796d80b6a1db78632f7451196b04f307329eb6": 4803656.83337912,
   "0xd329b88ba62483918c3f6c9421178345cf9eebc2": 2354576.34380581,
