@@ -1,0 +1,40 @@
+{
+ "desk01": {
+  "t": 1796926686650,
+  "block": 21834045,
+  "mid": 61.5165,
+  "market": "HYPE",
+  "quoting": true,
+  "bid": 61.4447,
+  "ask": 61.5985,
+  "deskMid": 61.5215,
+  "spreadBps": 25,
+  "inventoryUsdc": 8.024336,
+  "inventoryHype": 1.3124961820417693,
+  "navHype": 1.4429275921991938,
+  "shares": 1.5,
+  "navPerShare": 0.961951728132796,
+  "spreadCapturedHype": 0.0217747885330866,
+  "volumeHype": 44.82007166499374,
+  "desk": "0x450B454bD1043533B2277cE8335646C557C60888"
+ },
+ "desk02": {
+  "t": 1796926686650,
+  "block": 21834045,
+  "mid": 47619.5,
+  "market": "BTC",
+  "quoting": true,
+  "bid": 47567.04,
+  "ask": 47686.11,
+  "deskMid": 47626.5,
+  "spreadBps": 25,
+  "inventoryUsdc": 9.288,
+  "inventoryBtc": 0.00018686,
+  "navBtc": 0.00038187,
+  "shares": 0.00037308,
+  "navPerShare": 1.0235606304277902,
+  "spreadCapturedBtc": 0,
+  "volumeBtc": 0,
+  "desk": "0x03a4399AfF48A924d81ad024Ebb5B0F80FE60888"
+ }
+}
