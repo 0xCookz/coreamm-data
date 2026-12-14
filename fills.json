@@ -1,10 +1,46 @@
 {
- "updated": 1797214309719,
+ "updated": 1797223269808,
  "scanned": {
-  "desk01": 24262592,
-  "desk02": 24262592
+  "desk01": 24327272,
+  "desk02": 24327272
  },
  "fills": [
+  {
+   "t": 1797221471000,
+   "block": 24315891,
+   "tx": "0x7817e6aa979361aea30cdedfaa80560f7be9fa8bd7bea4686973d6854fbd7a1b",
+   "log": 2,
+   "desk": "desk01",
+   "market": "HYPE",
+   "side": "buy",
+   "usdc": 4.933782,
+   "asset": 0.081072,
+   "price": 60.8566,
+   "mid": 60.7805,
+   "bps": 12.52,
+   "spread": 0.000101,
+   "from": "0xd0139e643962dcaa519d113b71169bc87e01cb8a",
+   "via": "0xda60daea275bc16d176e892d7f841ac126ee4593",
+   "ours": false
+  },
+  {
+   "t": 1797221471000,
+   "block": 24315890,
+   "tx": "0x642eb780f6f2f60b610aa3b7ee7a3e5b9f49bae20619a8b6b763bce99da949a8",
+   "log": 5,
+   "desk": "desk01",
+   "market": "HYPE",
+   "side": "buy",
+   "usdc": 66.511462,
+   "asset": 1.092922,
+   "price": 60.8566,
+   "mid": 60.7805,
+   "bps": 12.52,
+   "spread": 0.001366,
+   "from": "0xa6cb02822042db046408c00ecbd3fa4150cbd51a",
+   "via": "0x1f84b083fe77b67ab5a6ef6428740dfd0e319bc0",
+   "ours": false
+  },
   {
    "t": 1797198100000,
    "block": 24140303,
@@ -1086,21 +1122,22 @@
    "ours": false
   }
  ],
- "count": 60,
+ "count": 62,
  "byDesk": {
   "desk01": {
-   "fills": 60,
-   "third": 60,
-   "usdc": 2971.74,
-   "buys": 33,
+   "fills": 62,
+   "third": 62,
+   "usdc": 3043.19,
+   "buys": 35,
    "sells": 27,
    "routers": {
+    "0xda60daea275bc16d176e892d7f841ac126ee4593": 1,
+    "0x1f84b083fe77b67ab5a6ef6428740dfd0e319bc0": 5,
     "0x3610067c5fee4eeaa89ec47d75e978021329e669": 1,
     "0x25d4f18a207606c0be9c29200d2a88fefd5e4a82": 20,
     "0xd5f10d9528f35805ed76c7bffdb3c19318c2633f": 4,
     "0x524d74e8101bb53c9fe29b427b05dd4526aa75b4": 11,
     "0xa0b18ce4d6d785e6d7acd7d570dac822908b3c2a": 12,
-    "0x1f84b083fe77b67ab5a6ef6428740dfd0e319bc0": 4,
     "0x0a1d513d04bb5ed3a912a54c481d241012880587": 1,
     "0xb218465b2a03ea76e63bb1e35fc4e97af7e51b6a": 5,
     "0xf2478294cae7355f8a676a50e9a514fcb13b0fd6": 2
