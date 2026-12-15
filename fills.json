@@ -1,11 +1,29 @@
 {
- "updated": 1797369748695,
+ "updated": 1797370350546,
  "scanned": {
-  "desk01": 25465461,
-  "desk02": 25465461,
-  "desk03": 25465461
+  "desk01": 25470613,
+  "desk02": 25470613,
+  "desk03": 25470613
  },
  "fills": [
+  {
+   "t": 1797369896000,
+   "block": 25466852,
+   "tx": "0x94308c832caa52be678a0d4c06ef9a815b1cda47e7c6d12c518526caeba9bd64",
+   "log": 2,
+   "desk": "desk01",
+   "market": "HYPE",
+   "side": "sell",
+   "usdc": 1.700143,
+   "asset": 0.026692,
+   "price": 63.6939,
+   "mid": 63.7735,
+   "bps": -12.49,
+   "spread": 0.000033,
+   "from": "0x07c84846fb95c980b4988465565152e102f66918",
+   "via": "0x3610067c5fee4eeaa89ec47d75e978021329e669",
+   "ours": false
+  },
   {
    "t": 1797264241000,
    "block": 24630285,
@@ -1213,17 +1231,17 @@
    "ours": false
   }
  ],
- "count": 67,
+ "count": 68,
  "byDesk": {
   "desk01": {
-   "fills": 67,
-   "third": 67,
-   "usdc": 3284.83,
+   "fills": 68,
+   "third": 68,
+   "usdc": 3286.53,
    "buys": 36,
-   "sells": 31,
+   "sells": 32,
    "routers": {
+    "0x3610067c5fee4eeaa89ec47d75e978021329e669": 5,
     "0x524d74e8101bb53c9fe29b427b05dd4526aa75b4": 12,
-    "0x3610067c5fee4eeaa89ec47d75e978021329e669": 4,
     "0x25d4f18a207606c0be9c29200d2a88fefd5e4a82": 21,
     "0xda60daea275bc16d176e892d7f841ac126ee4593": 1,
     "0x1f84b083fe77b67ab5a6ef6428740dfd0e319bc0": 5,
