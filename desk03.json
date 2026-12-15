@@ -1,0 +1,18 @@
+{
+ "t": 1797369065508,
+ "block": 25459644,
+ "market": "KNTQ",
+ "quoting": true,
+ "bid": 0.16906,
+ "ask": 0.16949,
+ "deskMid": 0.16927,
+ "spreadBps": 25,
+ "inventoryUsdc": 0,
+ "inventoryKntq": 0,
+ "navKntq": 0,
+ "shares": 0,
+ "navPerShare": null,
+ "spreadCapturedKntq": 0,
+ "volumeKntq": 0,
+ "desk": "0xea67d8e3F261E9A7a0A50410DB2e5Ea584C2C888"
+}
