@@ -1,11 +1,47 @@
 {
- "updated": 1797426690044,
+ "updated": 1797427334226,
  "scanned": {
-  "desk01": 25883642,
-  "desk02": 25883642,
-  "desk03": 25883642
+  "desk01": 25887961,
+  "desk02": 25887961,
+  "desk03": 25887961
  },
  "fills": [
+  {
+   "t": 1797427159000,
+   "block": 25886812,
+   "tx": "0x9bf4aacbb2c4e1fc3d257dd0c345a2288f98c100cb2ff811656dc72259724cf7",
+   "log": 4,
+   "desk": "desk01",
+   "market": "HYPE",
+   "side": "buy",
+   "usdc": 21.883998,
+   "asset": 0.350241,
+   "price": 62.4826,
+   "mid": 62.4045,
+   "bps": 12.52,
+   "spread": 0.000438,
+   "from": "0xd0139e643962dcaa519d113b71169bc87e01cb8a",
+   "via": "0xb527ecb6274829c5c1875dd86a3dc076d63fa3b0",
+   "ours": false
+  },
+  {
+   "t": 1797427159000,
+   "block": 25886811,
+   "tx": "0xa91f6cb70ee02dadeeef91f622f82161a595b7583e564fd50e747460c78e4c94",
+   "log": 10,
+   "desk": "desk01",
+   "market": "HYPE",
+   "side": "buy",
+   "usdc": 160.036382,
+   "asset": 2.561295,
+   "price": 62.4826,
+   "mid": 62.4045,
+   "bps": 12.52,
+   "spread": 0.003202,
+   "from": "0x785e295a4e716406e6ef45f7884039619c5c1bdb",
+   "via": "0x25d4f18a207606c0be9c29200d2a88fefd5e4a82",
+   "ours": false
+  },
   {
    "t": 1797419310000,
    "block": 25831472,
@@ -1501,20 +1537,20 @@
    "ours": false
   }
  ],
- "count": 83,
+ "count": 85,
  "byDesk": {
   "desk01": {
-   "fills": 83,
-   "third": 83,
-   "usdc": 4371.96,
-   "buys": 44,
+   "fills": 85,
+   "third": 85,
+   "usdc": 4553.88,
+   "buys": 46,
    "sells": 39,
    "routers": {
+    "0xb527ecb6274829c5c1875dd86a3dc076d63fa3b0": 2,
+    "0x25d4f18a207606c0be9c29200d2a88fefd5e4a82": 23,
     "0x3610067c5fee4eeaa89ec47d75e978021329e669": 7,
     "0xb6479abade465e232218444214c4360f414d1553": 8,
     "0xd5f10d9528f35805ed76c7bffdb3c19318c2633f": 6,
-    "0x25d4f18a207606c0be9c29200d2a88fefd5e4a82": 22,
-    "0xb527ecb6274829c5c1875dd86a3dc076d63fa3b0": 1,
     "0x524d74e8101bb53c9fe29b427b05dd4526aa75b4": 13,
     "0xda60daea275bc16d176e892d7f841ac126ee4593": 1,
     "0x1f84b083fe77b67ab5a6ef6428740dfd0e319bc0": 5,
