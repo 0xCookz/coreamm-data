@@ -1,11 +1,65 @@
 {
- "updated": 1797445407044,
+ "updated": 1797446052452,
  "scanned": {
-  "desk01": 26036326,
-  "desk02": 26036326,
-  "desk03": 26036326
+  "desk01": 26041680,
+  "desk02": 26041680,
+  "desk03": 26041680
  },
  "fills": [
+  {
+   "t": 1797445484000,
+   "block": 26037050,
+   "tx": "0x977ba9bf3149896e65f411f170a5cd7acefbd83530db3c096fc2dc5922268e03",
+   "log": 5,
+   "desk": "desk01",
+   "market": "HYPE",
+   "side": "buy",
+   "usdc": 159.285021,
+   "asset": 2.56043,
+   "price": 62.2103,
+   "mid": 62.1325,
+   "bps": 12.52,
+   "spread": 0.003201,
+   "from": "0x785e295a4e716406e6ef45f7884039619c5c1bdb",
+   "via": "0x25d4f18a207606c0be9c29200d2a88fefd5e4a82",
+   "ours": false
+  },
+  {
+   "t": 1797445447000,
+   "block": 26036752,
+   "tx": "0xf7e3d9a37297696f760f7868b94b6e9889d781616c8d75b42e94202397370277",
+   "log": 2,
+   "desk": "desk01",
+   "market": "HYPE",
+   "side": "sell",
+   "usdc": 21.764417,
+   "asset": 0.349805,
+   "price": 62.2187,
+   "mid": 62.2965,
+   "bps": -12.48,
+   "spread": 0.000437,
+   "from": "0xd0139e643962dcaa519d113b71169bc87e01cb8a",
+   "via": "0xb6479abade465e232218444214c4360f414d1553",
+   "ours": false
+  },
+  {
+   "t": 1797445447000,
+   "block": 26036751,
+   "tx": "0x76f3bf9c99061df0a5c800592ecf5de08b3eda06d7a94d86a6ec84ab6f98f1d9",
+   "log": 2,
+   "desk": "desk01",
+   "market": "HYPE",
+   "side": "sell",
+   "usdc": 159.27994,
+   "asset": 2.56,
+   "price": 62.2187,
+   "mid": 62.2965,
+   "bps": -12.48,
+   "spread": 0.0032,
+   "from": "0xee9f1e71daf0907be2c3a7b64dd592469ce4d1c2",
+   "via": "0x25d4f18a207606c0be9c29200d2a88fefd5e4a82",
+   "ours": false
+  },
   {
    "t": 1797435987000,
    "block": 25957483,
@@ -1987,17 +2041,17 @@
    "ours": false
   }
  ],
- "count": 110,
+ "count": 113,
  "byDesk": {
   "desk01": {
-   "fills": 110,
-   "third": 110,
-   "usdc": 6167.06,
-   "buys": 57,
-   "sells": 53,
+   "fills": 113,
+   "third": 113,
+   "usdc": 6507.39,
+   "buys": 58,
+   "sells": 55,
    "routers": {
-    "0xb6479abade465e232218444214c4360f414d1553": 23,
-    "0x25d4f18a207606c0be9c29200d2a88fefd5e4a82": 27,
+    "0x25d4f18a207606c0be9c29200d2a88fefd5e4a82": 29,
+    "0xb6479abade465e232218444214c4360f414d1553": 24,
     "0x3610067c5fee4eeaa89ec47d75e978021329e669": 10,
     "0xb527ecb6274829c5c1875dd86a3dc076d63fa3b0": 5,
     "0xd5f10d9528f35805ed76c7bffdb3c19318c2633f": 6,
