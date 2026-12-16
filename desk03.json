@@ -1,10 +1,10 @@
 {
- "t": 1797444754726,
- "block": 26030970,
+ "t": 1797445396418,
+ "block": 26036326,
  "market": "KNTQ",
  "quoting": true,
  "bid": 0.16702,
- "ask": 0.16743,
+ "ask": 0.16744,
  "deskMid": 0.16723,
  "spreadBps": 25,
  "inventoryUsdc": 0,
