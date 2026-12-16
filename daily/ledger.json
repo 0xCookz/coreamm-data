@@ -72,12 +72,12 @@
   "outsidePct": 40.4
  },
  "2026-12-16": {
-  "minutes": 46,
-  "sumAbs": 565.2657142857142,
-  "outside": 19.428571428571427,
+  "minutes": 47,
+  "sumAbs": 578.6899999999999,
+  "outside": 20.142857142857142,
   "worst": 45.53,
-  "leakedUsd": 56.5,
-  "meanAbs": 12.29,
-  "outsidePct": 42.2
+  "leakedUsd": 58.36,
+  "meanAbs": 12.31,
+  "outsidePct": 42.9
  }
 }
