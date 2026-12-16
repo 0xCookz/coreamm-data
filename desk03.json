@@ -1,6 +1,6 @@
 {
- "t": 1797385705970,
- "block": 25588984,
+ "t": 1797391499269,
+ "block": 25630575,
  "market": "KNTQ",
  "quoting": false,
  "bid": null,
@@ -9,7 +9,7 @@
  "spreadBps": 25,
  "inventoryUsdc": 0,
  "inventoryKntq": 0,
- "navKntq": 0,
+ "navKntq": null,
  "shares": 0,
  "navPerShare": null,
  "spreadCapturedKntq": 0,
