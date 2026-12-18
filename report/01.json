@@ -1,0 +1,529 @@
+{
+ "report": "01",
+ "title": "Twelve days at the mid",
+ "as_of": "2026-12-18T12:00:00Z",
+ "period": [
+  "2026-12-06",
+  "2026-12-18"
+ ],
+ "page": "https://coreamm.com/report/",
+ "pdf": "https://coreamm.com/report/coreamm-report-01.pdf",
+ "sources": {
+  "fills": "https://coreamm.com/data/fills.json",
+  "oracle": "https://coreamm.com/data/oracle/{hype|btc}/YYYY-MM-DD.json",
+  "leak_ledger": "https://coreamm.com/data/daily/ledger.json",
+  "leak_minutes": "https://coreamm.com/data/days/",
+  "markout_candles": "Hyperliquid candleSnapshot 5m, perp HYPE and BTC, mid = (open+close)/2 of the candle containing t+h"
+ },
+ "fills": {
+  "fills_total": 139,
+  "fills_third": 139,
+  "fills_ours": 0,
+  "buys": 69,
+  "sells": 70,
+  "usdc_buys": 4095.04,
+  "usdc_sells": 4094.31,
+  "usdc_total": 8189.35,
+  "wallets": 8,
+  "routers": 13,
+  "size_median": 59.59,
+  "size_mean": 58.92,
+  "size_p90": 140.36,
+  "size_max": 169.16,
+  "first_fill": "2026-12-07 12:33",
+  "last_fill": "2026-12-18 07:53"
+ },
+ "fills_by_day": {
+  "2026-12-07": {
+   "n": 39,
+   "usdc": 1993.49,
+   "buys": 23,
+   "sells": 16,
+   "wallets": 7
+  },
+  "2026-12-08": {
+   "n": 14,
+   "usdc": 519.36,
+   "buys": 7,
+   "sells": 7,
+   "wallets": 5
+  },
+  "2026-12-09": {
+   "n": 1,
+   "usdc": 0.72,
+   "buys": 0,
+   "sells": 1,
+   "wallets": 1
+  },
+  "2026-12-10": {
+   "n": 3,
+   "usdc": 231.43,
+   "buys": 2,
+   "sells": 1,
+   "wallets": 2
+  },
+  "2026-12-12": {
+   "n": 1,
+   "usdc": 76.69,
+   "buys": 0,
+   "sells": 1,
+   "wallets": 1
+  },
+  "2026-12-13": {
+   "n": 2,
+   "usdc": 150.06,
+   "buys": 1,
+   "sells": 1,
+   "wallets": 2
+  },
+  "2026-12-14": {
+   "n": 7,
+   "usdc": 313.09,
+   "buys": 3,
+   "sells": 4,
+   "wallets": 4
+  },
+  "2026-12-15": {
+   "n": 6,
+   "usdc": 390.57,
+   "buys": 3,
+   "sells": 3,
+   "wallets": 2
+  },
+  "2026-12-16": {
+   "n": 50,
+   "usdc": 3410.67,
+   "buys": 23,
+   "sells": 27,
+   "wallets": 6
+  },
+  "2026-12-17": {
+   "n": 12,
+   "usdc": 912.43,
+   "buys": 7,
+   "sells": 5,
+   "wallets": 4
+  },
+  "2026-12-18": {
+   "n": 4,
+   "usdc": 190.87,
+   "buys": 0,
+   "sells": 4,
+   "wallets": 2
+  }
+ },
+ "fills_by_utc_hour": [
+  5,
+  3,
+  3,
+  0,
+  2,
+  4,
+  5,
+  5,
+  3,
+  2,
+  1,
+  1,
+  5,
+  12,
+  16,
+  29,
+  5,
+  1,
+  13,
+  0,
+  4,
+  8,
+  10,
+  2
+ ],
+ "distance_from_mid_bps": {
+  "4": 29,
+  "-4": 22,
+  "12.52": 40,
+  "-12.48": 40,
+  "-12.49": 7,
+  "-12.5": 1
+ },
+ "mid_age_at_fill_s": {
+  "n": 139,
+  "med": 8.0,
+  "p90": 31.4,
+  "max": 85.0,
+  "le10": 87,
+  "gt60": 9,
+  "hist": [
+   47,
+   32,
+   22,
+   13,
+   7,
+   2,
+   2,
+   2,
+   1,
+   1,
+   0,
+   1,
+   2,
+   3,
+   0,
+   3,
+   0,
+   1,
+   0
+  ]
+ },
+ "oracle": {
+  "hype": {
+   "n": 28511,
+   "first": "2026-12-06 14:22",
+   "last": "2026-12-18 11:35",
+   "step_med": 3.95,
+   "step_p90": 9.98,
+   "step_max": 258.0,
+   "gap_med": 14.0,
+   "gap_p90": 24.0,
+   "clock_share": 0.16,
+   "outages_gt5m": 239,
+   "relayers": 1,
+   "px_min": 57.229,
+   "px_max": 66.7485
+  },
+  "btc": {
+   "n": 13699,
+   "first": "2026-12-09 19:42",
+   "last": "2026-12-18 11:35",
+   "step_med": 3.11,
+   "step_p90": 7.9,
+   "step_max": 365.6,
+   "gap_med": 16,
+   "gap_p90": 25.0,
+   "clock_share": 0.251,
+   "outages_gt5m": 148,
+   "relayers": 1,
+   "px_min": 42492.5,
+   "px_max": 50609.5
+  }
+ },
+ "mid_move_after_post_bps": {
+  "hype": {
+   "10": {
+    "p50": 4.5,
+    "p90": 10.5,
+    "p99": 21.4,
+    "n": 10836
+   },
+   "20": {
+    "p50": 4.6,
+    "p90": 11.5,
+    "p99": 23.9,
+    "n": 21551
+   },
+   "30": {
+    "p50": 4.8,
+    "p90": 13.7,
+    "p99": 29.0,
+    "n": 28014
+   },
+   "45": {
+    "p50": 6.0,
+    "p90": 17.2,
+    "p99": 36.4,
+    "n": 28194
+   },
+   "60": {
+    "p50": 7.1,
+    "p90": 20.4,
+    "p99": 42.6,
+    "n": 28201
+   },
+   "90": {
+    "p50": 9.1,
+    "p90": 25.5,
+    "p99": 52.9,
+    "n": 28217
+   }
+  },
+  "btc": {
+   "10": {
+    "p50": 3.9,
+    "p90": 8.7,
+    "p99": 19.1,
+    "n": 4018
+   },
+   "20": {
+    "p50": 3.8,
+    "p90": 9.7,
+    "p99": 20.6,
+    "n": 8613
+   },
+   "30": {
+    "p50": 3.3,
+    "p90": 10.6,
+    "p99": 23.7,
+    "n": 13243
+   },
+   "45": {
+    "p50": 4.3,
+    "p90": 13.3,
+    "p99": 29.6,
+    "n": 13496
+   },
+   "60": {
+    "p50": 5.1,
+    "p90": 15.6,
+    "p99": 34.7,
+    "n": 13504
+   },
+   "90": {
+    "p50": 6.4,
+    "p90": 19.5,
+    "p99": 43.6,
+    "n": 13513
+   }
+  }
+ },
+ "markout_bps": {
+  "definition": "desk side, spread included, horizon in minutes; mean, volume-weighted (vw), share of fills ahead (pos), USDC",
+  "by_horizon": {
+   "5": {
+    "n": 139,
+    "mean": -11.42,
+    "vw": -8.21,
+    "pos": 0.396,
+    "usd": -6.72,
+    "med": -10.13
+   },
+   "15": {
+    "n": 139,
+    "mean": -14.14,
+    "vw": -8.37,
+    "pos": 0.446,
+    "usd": -6.86,
+    "med": -13.04
+   },
+   "60": {
+    "n": 139,
+    "mean": -20.81,
+    "vw": -17.29,
+    "pos": 0.396,
+    "usd": -14.16,
+    "med": -11.82
+   }
+  },
+  "spread_collected_usdc": 8.2,
+  "vw_15min_by_day": {
+   "2026-12-07": -1.53,
+   "2026-12-08": -26.46,
+   "2026-12-09": -10.88,
+   "2026-12-10": -6.9,
+   "2026-12-12": -34.44,
+   "2026-12-13": 4.44,
+   "2026-12-14": 3.68,
+   "2026-12-15": -10.41,
+   "2026-12-16": -12.29,
+   "2026-12-17": -4.2,
+   "2026-12-18": 2.43
+  }
+ },
+ "gas": {
+  "fill": {
+   "n": 101,
+   "med": 258983,
+   "min": 194714,
+   "p90": 361268,
+   "max": 572990
+  },
+  "post": 42850,
+  "base_fee_gwei": 0.5
+ },
+ "curve_pools": {
+  "ledger": {
+   "days": 11,
+   "minutes": 5096,
+   "leaked": 25915.0,
+   "meanAbs": 19.16,
+   "outside": 58.6,
+   "worst": 103.61,
+   "by_day": {
+    "2026-12-08": {
+     "minutes": 172,
+     "meanAbs": 19.56,
+     "outsidePct": 68.5,
+     "leakedUsd": 651.45
+    },
+    "2026-12-09": {
+     "minutes": 980,
+     "meanAbs": 36.17,
+     "outsidePct": 93.1,
+     "leakedUsd": 13710
+    },
+    "2026-12-10": {
+     "minutes": 350,
+     "meanAbs": 19.25,
+     "outsidePct": 63.1,
+     "leakedUsd": 2275.89
+    },
+    "2026-12-11": {
+     "minutes": 83,
+     "meanAbs": 10.83,
+     "outsidePct": 28.7,
+     "leakedUsd": 129.09
+    },
+    "2026-12-12": {
+     "minutes": 110,
+     "meanAbs": 9.27,
+     "outsidePct": 26,
+     "leakedUsd": 26.39
+    },
+    "2026-12-13": {
+     "minutes": 71,
+     "meanAbs": 11.85,
+     "outsidePct": 41,
+     "leakedUsd": 44.5
+    },
+    "2026-12-14": {
+     "minutes": 682,
+     "meanAbs": 13.82,
+     "outsidePct": 48.6,
+     "leakedUsd": 1023.05
+    },
+    "2026-12-15": {
+     "minutes": 816,
+     "meanAbs": 12.75,
+     "outsidePct": 40.4,
+     "leakedUsd": 2043.83
+    },
+    "2026-12-16": {
+     "minutes": 868,
+     "meanAbs": 14.83,
+     "outsidePct": 48.7,
+     "leakedUsd": 1672.25
+    },
+    "2026-12-17": {
+     "minutes": 813,
+     "meanAbs": 17.82,
+     "outsidePct": 61.2,
+     "leakedUsd": 4001.77
+    },
+    "2026-12-18": {
+     "minutes": 151,
+     "meanAbs": 14.06,
+     "outsidePct": 47.8,
+     "leakedUsd": 336.31
+    }
+   }
+  },
+  "pools": {
+   "uni-v4-hype-usdc": {
+    "name": "Uniswap v4 \u00b7 HYPE/USDC",
+    "n": 5097,
+    "meanAbs": 20.04,
+    "outside": 63.9,
+    "worst": -99.36
+   },
+   "uni-v4-hype-usdc-30": {
+    "name": "Uniswap v4 \u00b7 HYPE/USDC 0.3%",
+    "n": 5098,
+    "meanAbs": 25.58,
+    "outside": 73.2,
+    "worst": -90.19
+   },
+   "uni-v4-whype-usdc": {
+    "name": "Uniswap v4 \u00b7 WHYPE/USDC",
+    "n": 5098,
+    "meanAbs": 20.72,
+    "outside": 63.8,
+    "worst": -103.61
+   },
+   "aero-slipstream": {
+    "name": "Aero Slipstream \u00b7 USDC/WHYPE",
+    "n": 5094,
+    "meanAbs": 18.29,
+    "outside": 59.4,
+    "worst": -81.88
+   },
+   "ramses-v3": {
+    "name": "Ramses v3 \u00b7 USDC/WHYPE 0.13%",
+    "n": 5094,
+    "meanAbs": 18.6,
+    "outside": 59.4,
+    "worst": -83.49
+   },
+   "uni-v4-ubtc-usdc": {
+    "name": "Uniswap v4 \u00b7 UBTC/USDC",
+    "n": 4181,
+    "meanAbs": 12.09,
+    "outside": 39.6,
+    "worst": 101.75
+   },
+   "uni-v3-ubtc-usdc-10": {
+    "name": "Uniswap v3 \u00b7 UBTC/USDC 0.1%",
+    "n": 4180,
+    "meanAbs": 11,
+    "outside": 31.8,
+    "worst": -96.83
+   }
+  }
+ },
+ "desks_at_writing": {
+  "desk01": {
+   "t": 1797593718779,
+   "block": 27147424,
+   "mid": 63.4565,
+   "market": "HYPE",
+   "quoting": true,
+   "bid": 63.3773,
+   "ask": 63.5359,
+   "deskMid": 63.4565,
+   "spreadBps": 25,
+   "inventoryUsdc": 0.730492,
+   "inventoryHype": 3.0399076857275342,
+   "navHype": 3.0514193827168103,
+   "shares": 3.375777451126702,
+   "navPerShare": 0.9039160391625835,
+   "spreadCapturedHype": 0.131913534087339,
+   "volumeHype": 132.93106810839566,
+   "desk": "0x450B454bD1043533B2277cE8335646C557C60888"
+  },
+  "desk02": {
+   "t": 1797593718779,
+   "block": 27147424,
+   "mid": 44450.5,
+   "market": "BTC",
+   "quoting": true,
+   "bid": 44395.01,
+   "ask": 44506.13,
+   "deskMid": 44450.5,
+   "spreadBps": 25,
+   "inventoryUsdc": 9.288,
+   "inventoryBtc": 0.00018686,
+   "navBtc": 0.00039581,
+   "shares": 0.00037308,
+   "navPerShare": 1.0609252707194168,
+   "spreadCapturedBtc": 0,
+   "volumeBtc": 0,
+   "desk": "0x03a4399AfF48A924d81ad024Ebb5B0F80FE60888"
+  },
+  "desk03": {
+   "t": 1797593718779,
+   "block": 27147424,
+   "market": "KNTQ",
+   "quoting": true,
+   "bid": 0.18161,
+   "ask": 0.18207,
+   "deskMid": 0.18184,
+   "spreadBps": 25,
+   "inventoryUsdc": 0,
+   "inventoryKntq": 0,
+   "navKntq": 0,
+   "shares": 0,
+   "navPerShare": null,
+   "spreadCapturedKntq": 0,
+   "volumeKntq": 0,
+   "desk": "0xea67d8e3F261E9A7a0A50410DB2e5Ea584C2C888"
+  }
+ }
+}
