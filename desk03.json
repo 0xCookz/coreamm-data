@@ -1,6 +1,6 @@
 {
- "t": 1797676955813,
- "block": 27723555,
+ "t": 1797677965666,
+ "block": 27729744,
  "market": "KNTQ",
  "quoting": false,
  "bid": null,
@@ -12,7 +12,7 @@
  "navKntq": null,
  "shares": 0,
  "navPerShare": null,
- "spreadCapturedKntq": 0,
+ "spreadCapturedKntq": null,
  "volumeKntq": 0,
  "desk": "0xea67d8e3F261E9A7a0A50410DB2e5Ea584C2C888"
 }
