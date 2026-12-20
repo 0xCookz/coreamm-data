@@ -1,128 +1,128 @@
 {
  "since": 1796763792164,
- "minutes": 5932,
+ "minutes": 5940,
  "pools": {
   "uni-v4-hype-usdc": {
    "name": "Uniswap v4 · HYPE/USDC",
-   "n": 5931,
-   "sumAbs": 112495.75000000003,
+   "n": 5939,
+   "sumAbs": 112519.06000000003,
    "outside": 3617,
    "worst": -99.36,
    "last": {
-    "px": 66.2583,
-    "bps": -6.67
+    "px": 66.1999,
+    "bps": -5.98
    },
-   "meanAbs": 18.97,
+   "meanAbs": 18.95,
    "market": "HYPE"
   },
   "uni-v4-hype-usdc-30": {
    "name": "Uniswap v4 · HYPE/USDC 0.3%",
-   "n": 5931,
-   "sumAbs": 146979.19999999984,
+   "n": 5939,
+   "sumAbs": 147019.57999999984,
    "outside": 4274,
    "worst": -90.19,
    "last": {
-    "px": 66.2129,
-    "bps": -13.52
+    "px": 66.2082,
+    "bps": -4.72
    },
-   "meanAbs": 24.78,
+   "meanAbs": 24.75,
    "market": "HYPE"
   },
   "uni-v4-whype-usdc": {
    "name": "Uniswap v4 · WHYPE/USDC",
-   "n": 5932,
-   "sumAbs": 117480.15000000023,
+   "n": 5940,
+   "sumAbs": 117502.46000000021,
    "outside": 3667,
    "worst": -103.61,
    "last": {
-    "px": 66.2491,
-    "bps": -8.05
+    "px": 66.2462,
+    "bps": 1.01
    },
-   "meanAbs": 19.8,
+   "meanAbs": 19.78,
    "market": "HYPE"
   },
   "aero-slipstream": {
    "name": "Aero Slipstream · USDC/WHYPE",
-   "n": 5928,
-   "sumAbs": 102066.03999999967,
+   "n": 5936,
+   "sumAbs": 102091.15999999967,
    "outside": 3342,
    "worst": -81.88,
    "last": {
-    "px": 66.2741,
-    "bps": -4.29
+    "px": 66.213,
+    "bps": -4
    },
-   "meanAbs": 17.22,
+   "meanAbs": 17.2,
    "market": "HYPE"
   },
   "ramses-v3": {
    "name": "Ramses v3 · USDC/WHYPE 0.13%",
-   "n": 5928,
-   "sumAbs": 104254.89999999969,
+   "n": 5936,
+   "sumAbs": 104285.14999999969,
    "outside": 3358,
    "worst": -83.49,
    "last": {
-    "px": 66.2688,
-    "bps": -5.09
+    "px": 66.2038,
+    "bps": -5.39
    },
-   "meanAbs": 17.59,
+   "meanAbs": 17.57,
    "market": "HYPE"
   },
   "uni-v4-ubtc-usdc": {
    "name": "Uniswap v4 · UBTC/USDC",
-   "n": 5015,
-   "sumAbs": 59586.12000000018,
+   "n": 5023,
+   "sumAbs": 59622.47000000018,
    "outside": 1952,
    "worst": 101.75,
    "last": {
     "px": 46472.33,
-    "bps": 0.39
+    "bps": -11.21
    },
    "market": "BTC",
-   "meanAbs": 11.88
+   "meanAbs": 11.87
   },
   "uni-v3-ubtc-usdc-10": {
    "name": "Uniswap v3 · UBTC/USDC 0.1%",
-   "n": 5014,
-   "sumAbs": 53087.159999999836,
+   "n": 5022,
+   "sumAbs": 53123.759999999835,
    "outside": 1509,
    "worst": -96.83,
    "last": {
     "px": 46499.52,
-    "bps": 6.24
+    "bps": -5.37
    },
    "market": "BTC",
-   "meanAbs": 10.59
+   "meanAbs": 10.58
   }
  },
  "band": 12.5,
  "leakedUsd": 27027.98,
- "updated": 1797770594842,
- "block": 28338746,
- "mid": 66.3025,
+ "updated": 1797771245833,
+ "block": 28344205,
+ "mid": 66.2395,
  "volumes": {
-  "0x97796d80b6a1db78632f7451196b04f307329eb6": 2655430.78415646,
-  "0xd329b88ba62483918c3f6c9421178345cf9eebc2": 705153.222154999,
-  "0x7bc032d75b742560db1a08dad3599623e39beae42856b592e132c0b498a62752": 530992.105848974,
-  "0x898996f6eee8c3eb91b597e5eff8566316d3746df59c38cec72856aece1e5795": 317262.402842267,
-  "0xf3ac4f8eedc7d6f26e56d6d41955216fe2a2530891a565e53db50e4b6d186573": 306890.880691465,
-  "0x5ecb73050f35d8bd67231512c3bef91ad0b3dcc7": 204845.243766205,
-  "0xa3f234a829d1c4a980e9776ccddf4b0c12070e03a0558d1eed2e9c0090d3cd7a": 201695.259779258,
-  "0xf9b8a9101438145d62c9f03156b203c6c573931167e2d36f9061a32575706c8a": 154684.124101483,
-  "0xb3032695ffb0a66e6342876dd2386835471466cb2bb70f341947d98a69e265cc": 138795.710825395,
-  "0xc405f5a1878e005804ee20b3b0007860aefb552f58cb54b056ecbb8c39ca6d89": 99907.7205693129,
-  "0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d": 93756.9846668486,
-  "0xc638eead649de5e701e1534549206483207aac6fc849e8c2203122ee349070de": 86655.1633426081,
-  "0xde07161f99a7c01c56f602e73f31918cbdac9bbc": 73664.8412962764,
-  "0x4d5cca6bf05af4fd6c59714b2f7caa6dbfeeca79": 71175.4628505718,
-  "0xc0f1360ab8a3f8067704f6cecd24c73071353cd4eea6a2b1085f8260c553c9e6": 66836.7169650711,
-  "0x82da3336a6cf0e93355235f04baa2e5e9ba40fda6acb63b3d4a272961e9292f9": 60354.448650839,
-  "0x8b3bcaf34559f781421277626ebb51fb09ce360f": 51263.210989195,
-  "0xee608adaff92fff7334dcdabbcfbd0218f617b6a84046f7f48ca6ce2fce385d5": 40646.4423570378,
-  "0xc22f862224bc03d2f8c98ab0521571526b9ea5fc2203641faf2301ba9fadfd59": 39518.118466245,
-  "0x87f04c2b3be96082a868a09a9d63491a26b38f94": 39196.8897046114
+  "0x97796d80b6a1db78632f7451196b04f307329eb6": 2537136.78436995,
+  "0xd329b88ba62483918c3f6c9421178345cf9eebc2": 666131.077123476,
+  "0x7bc032d75b742560db1a08dad3599623e39beae42856b592e132c0b498a62752": 492505.803601905,
+  "0x898996f6eee8c3eb91b597e5eff8566316d3746df59c38cec72856aece1e5795": 304610.905629222,
+  "0xf3ac4f8eedc7d6f26e56d6d41955216fe2a2530891a565e53db50e4b6d186573": 301885.946717003,
+  "0x5ecb73050f35d8bd67231512c3bef91ad0b3dcc7": 195618.964038866,
+  "0xa3f234a829d1c4a980e9776ccddf4b0c12070e03a0558d1eed2e9c0090d3cd7a": 174965.836134134,
+  "0xf9b8a9101438145d62c9f03156b203c6c573931167e2d36f9061a32575706c8a": 132573.718459102,
+  "0xb3032695ffb0a66e6342876dd2386835471466cb2bb70f341947d98a69e265cc": 125274.45897924,
+  "0xc405f5a1878e005804ee20b3b0007860aefb552f58cb54b056ecbb8c39ca6d89": 94123.7434663407,
+  "0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d": 94076.9261821897,
+  "0xc638eead649de5e701e1534549206483207aac6fc849e8c2203122ee349070de": 68099.032574997,
+  "0xde07161f99a7c01c56f602e73f31918cbdac9bbc": 65374.8916405271,
+  "0x4d5cca6bf05af4fd6c59714b2f7caa6dbfeeca79": 62864.2016085897,
+  "0x82da3336a6cf0e93355235f04baa2e5e9ba40fda6acb63b3d4a272961e9292f9": 59600.2111863574,
+  "0xc0f1360ab8a3f8067704f6cecd24c73071353cd4eea6a2b1085f8260c553c9e6": 52928.8614639278,
+  "0x8b3bcaf34559f781421277626ebb51fb09ce360f": 48765.1783679113,
+  "0xee608adaff92fff7334dcdabbcfbd0218f617b6a84046f7f48ca6ce2fce385d5": 40324.8549120209,
+  "0xc22f862224bc03d2f8c98ab0521571526b9ea5fc2203641faf2301ba9fadfd59": 35730.0790879744,
+  "0x87f04c2b3be96082a868a09a9d63491a26b38f94": 31703.6809065101
  },
  "mids": {
-  "HYPE": 66.3025,
-  "BTC": 46470.5
+  "HYPE": 66.2395,
+  "BTC": 46524.5
  }
 }
