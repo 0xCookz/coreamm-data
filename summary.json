@@ -1,104 +1,104 @@
 {
  "since": 1796763792164,
- "minutes": 7515,
+ "minutes": 7523,
  "pools": {
   "uni-v4-hype-usdc": {
    "name": "Uniswap v4 · HYPE/USDC",
-   "n": 7514,
-   "sumAbs": 135784.92000000022,
-   "outside": 4486,
+   "n": 7522,
+   "sumAbs": 135892.0700000002,
+   "outside": 4491,
    "worst": -99.36,
    "last": {
-    "px": 68.8769,
-    "bps": -7.92
+    "px": 68.992,
+    "bps": -10.79
    },
    "meanAbs": 18.07,
    "market": "HYPE"
   },
   "uni-v4-hype-usdc-30": {
    "name": "Uniswap v4 · HYPE/USDC 0.3%",
-   "n": 7514,
-   "sumAbs": 182082.76999999973,
-   "outside": 5386,
+   "n": 7522,
+   "sumAbs": 182209.45999999973,
+   "outside": 5391,
    "worst": -90.19,
    "last": {
-    "px": 68.977,
-    "bps": 6.6
+    "px": 68.981,
+    "bps": -12.37
    },
-   "meanAbs": 24.23,
+   "meanAbs": 24.22,
    "market": "HYPE"
   },
   "uni-v4-whype-usdc": {
    "name": "Uniswap v4 · WHYPE/USDC",
-   "n": 7515,
-   "sumAbs": 142793.97000000053,
-   "outside": 4536,
+   "n": 7523,
+   "sumAbs": 142946.16000000053,
+   "outside": 4542,
    "worst": -103.61,
    "last": {
-    "px": 68.8709,
-    "bps": -8.79
+    "px": 68.9846,
+    "bps": -11.85
    },
    "meanAbs": 19,
    "market": "HYPE"
   },
   "aero-slipstream": {
    "name": "Aero Slipstream · USDC/WHYPE",
-   "n": 7511,
-   "sumAbs": 123190.99999999952,
-   "outside": 4138,
+   "n": 7519,
+   "sumAbs": 123311.31999999953,
+   "outside": 4144,
    "worst": -81.88,
    "last": {
-    "px": 68.8594,
-    "bps": -10.46
+    "px": 68.9529,
+    "bps": -16.45
    },
    "meanAbs": 16.4,
    "market": "HYPE"
   },
   "ramses-v3": {
    "name": "Ramses v3 · USDC/WHYPE 0.13%",
-   "n": 7510,
-   "sumAbs": 127793.93999999986,
-   "outside": 4172,
+   "n": 7518,
+   "sumAbs": 127932.20999999986,
+   "outside": 4178,
    "worst": -83.49,
    "last": {
-    "px": 68.8633,
-    "bps": -9.89
+    "px": 68.943,
+    "bps": -17.89
    },
    "meanAbs": 17.02,
    "market": "HYPE"
   },
   "uni-v4-ubtc-usdc": {
    "name": "Uniswap v4 · UBTC/USDC",
-   "n": 6597,
-   "sumAbs": 77276.95000000017,
-   "outside": 2537,
+   "n": 6605,
+   "sumAbs": 77560.48000000016,
+   "outside": 2545,
    "worst": 101.75,
    "last": {
     "px": 48379.39,
-    "bps": -7.25
+    "bps": -29.29
    },
    "market": "BTC",
-   "meanAbs": 11.71
+   "meanAbs": 11.74
   },
   "uni-v3-ubtc-usdc-10": {
    "name": "Uniswap v3 · UBTC/USDC 0.1%",
-   "n": 6596,
-   "sumAbs": 68615.6500000001,
-   "outside": 1984,
+   "n": 6604,
+   "sumAbs": 68895.55000000008,
+   "outside": 1992,
    "worst": -96.83,
    "last": {
-    "px": 48362.35,
-    "bps": -10.77
+    "px": 48400.86,
+    "bps": -24.86
    },
    "market": "BTC",
-   "meanAbs": 10.4
+   "meanAbs": 10.43
   }
  },
  "band": 12.5,
- "leakedUsd": 31405,
- "updated": 1798121361752,
- "block": 30636005,
- "mid": 68.9315,
+ "leakedUsd": 31423.53,
+ "updated": 1798122011674,
+ "block": null,
+ "mid": 69.0665,
  "volumes": {
   "0x97796d80b6a1db78632f7451196b04f307329eb6": 4793196.45738283,
   "0xf3ac4f8eedc7d6f26e56d6d41955216fe2a2530891a565e53db50e4b6d186573": 1383953.9615543,
@@ -122,7 +122,7 @@
   "0xde07161f99a7c01c56f602e73f31918cbdac9bbc": 35273.0329689809
  },
  "mids": {
-  "HYPE": 68.9315,
-  "BTC": 48414.5
+  "HYPE": 69.0665,
+  "BTC": 48521.5
  }
 }
