@@ -1,8 +1,8 @@
 {
  "desk01": {
-  "t": 1798293369887,
-  "block": 31877757,
-  "mid": 69.7955,
+  "t": 1798294018382,
+  "block": 31882243,
+  "mid": 69.8305,
   "market": "HYPE",
   "quoting": false,
   "bid": null,
@@ -19,9 +19,9 @@
   "desk": "0x450B454bD1043533B2277cE8335646C557C60888"
  },
  "desk02": {
-  "t": 1798293369887,
-  "block": 31877757,
-  "mid": 49451.5,
+  "t": 1798294018382,
+  "block": 31882243,
+  "mid": 49469.5,
   "market": "BTC",
   "quoting": false,
   "bid": null,
@@ -38,8 +38,8 @@
   "desk": "0x03a4399AfF48A924d81ad024Ebb5B0F80FE60888"
  },
  "desk03": {
-  "t": 1798293369887,
-  "block": 31877757,
+  "t": 1798294018382,
+  "block": 31882243,
   "market": "KNTQ",
   "quoting": false,
   "bid": null,
