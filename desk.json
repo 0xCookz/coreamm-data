@@ -1,7 +1,7 @@
 {
- "t": 1798430317183,
- "block": 32606930,
- "mid": 68.9655,
+ "t": 1798431666610,
+ "block": 32611149,
+ "mid": 68.6645,
  "market": "HYPE",
  "quoting": false,
  "bid": null,
@@ -14,6 +14,6 @@
  "shares": 3.375777451126702,
  "navPerShare": null,
  "spreadCapturedHype": 0.1466712674409134,
- "volumeHype": null,
+ "volumeHype": 144.73725479125522,
  "desk": "0x450B454bD1043533B2277cE8335646C557C60888"
 }
