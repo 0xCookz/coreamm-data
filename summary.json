@@ -1,16 +1,16 @@
 {
  "since": 1796763792164,
- "minutes": 10442,
+ "minutes": 10443,
  "pools": {
   "uni-v4-hype-usdc": {
    "name": "Uniswap v4 · HYPE/USDC",
-   "n": 10441,
-   "sumAbs": 167097.16000000096,
+   "n": 10442,
+   "sumAbs": 167103.93000000095,
    "outside": 5622,
    "worst": -99.36,
    "last": {
-    "px": 69.1285,
-    "bps": -18.55
+    "px": 69.0237,
+    "bps": -6.77
    },
    "meanAbs": 16,
    "market": "HYPE"
@@ -43,62 +43,62 @@
   },
   "aero-slipstream": {
    "name": "Aero Slipstream · USDC/WHYPE",
-   "n": 10438,
-   "sumAbs": 155095.97999999975,
-   "outside": 5280,
+   "n": 10439,
+   "sumAbs": 155126.44999999975,
+   "outside": 5281,
    "worst": -81.88,
    "last": {
-    "px": 69.1351,
-    "bps": -17.61
+    "px": 69.281,
+    "bps": 30.47
    },
    "meanAbs": 14.86,
    "market": "HYPE"
   },
   "ramses-v3": {
    "name": "Ramses v3 · USDC/WHYPE 0.13%",
-   "n": 10435,
-   "sumAbs": 162521.53999999992,
-   "outside": 5388,
+   "n": 10436,
+   "sumAbs": 162546.5599999999,
+   "outside": 5389,
    "worst": -83.49,
    "last": {
-    "px": 69.1108,
-    "bps": -21.11
+    "px": 69.2433,
+    "bps": 25.02
    },
-   "meanAbs": 15.57,
+   "meanAbs": 15.58,
    "market": "HYPE"
   },
   "uni-v4-ubtc-usdc": {
    "name": "Uniswap v4 · UBTC/USDC",
-   "n": 9523,
-   "sumAbs": 117799.64000000035,
-   "outside": 3936,
+   "n": 9524,
+   "sumAbs": 117860.19000000035,
+   "outside": 3937,
    "worst": 101.75,
    "last": {
-    "px": 48962.75,
-    "bps": -12.39
+    "px": 49148.29,
+    "bps": 60.55
    },
    "market": "BTC",
-   "meanAbs": 12.37
+   "meanAbs": 12.38
   },
   "uni-v3-ubtc-usdc-10": {
    "name": "Uniswap v3 · UBTC/USDC 0.1%",
-   "n": 9522,
-   "sumAbs": 105368.87000000052,
-   "outside": 3199,
+   "n": 9523,
+   "sumAbs": 105422.56000000052,
+   "outside": 3200,
    "worst": -96.83,
    "last": {
-    "px": 48973.86,
-    "bps": -10.13
+    "px": 49114.77,
+    "bps": 53.69
    },
    "market": "BTC",
    "meanAbs": 11.07
   }
  },
  "band": 12.5,
- "leakedUsd": 33801.95,
- "updated": 1798505306321,
- "block": 32958456,
- "mid": 69.257,
+ "leakedUsd": 33808.65,
+ "updated": 1798506289747,
+ "block": 32963159,
+ "mid": 69.0705,
  "volumes": {
   "0x97796d80b6a1db78632f7451196b04f307329eb6": 4816524.26407293,
   "0xf3ac4f8eedc7d6f26e56d6d41955216fe2a2530891a565e53db50e4b6d186573": 1169501.39125473,
@@ -122,7 +122,7 @@
   "0x82da3336a6cf0e93355235f04baa2e5e9ba40fda6acb63b3d4a272961e9292f9": 29057.6693011992
  },
  "mids": {
-  "HYPE": 69.257,
-  "BTC": 49023.5
+  "HYPE": 69.0705,
+  "BTC": 48852.5
  }
 }
