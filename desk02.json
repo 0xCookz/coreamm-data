@@ -1,7 +1,7 @@
 {
- "t": 1798633288148,
- "block": 33507489,
- "mid": 48633.5,
+ "t": 1798633961042,
+ "block": 33509899,
+ "mid": 48656.5,
  "market": "BTC",
  "quoting": false,
  "bid": null,
@@ -14,6 +14,6 @@
  "shares": 0.00037308,
  "navPerShare": null,
  "spreadCapturedBtc": 0,
- "volumeBtc": 0,
+ "volumeBtc": null,
  "desk": "0x03a4399AfF48A924d81ad024Ebb5B0F80FE60888"
 }
