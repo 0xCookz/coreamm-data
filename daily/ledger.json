@@ -216,12 +216,12 @@
   "outsidePct": 67
  },
  "2027-01-01": {
-  "minutes": 475,
-  "sumAbs": 4033.592857142858,
-  "outside": 113.71428571428604,
+  "minutes": 483,
+  "sumAbs": 4133.52,
+  "outside": 116.8571428571432,
   "worst": 49.56,
-  "leakedUsd": 92.67,
-  "meanAbs": 8.49,
-  "outsidePct": 23.9
+  "leakedUsd": 98.95,
+  "meanAbs": 8.56,
+  "outsidePct": 24.2
  }
 }
